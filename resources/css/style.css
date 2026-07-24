@@ -5,3 +5,14 @@ body {
   font-family: Verdana, sans-serif;
   text-align: center;
 }
+
+h1 {
+  margin: 36px 20px 30px;
+  font-size: 50px;
+  font-weight: normal;
+}
+
+.cta {
+  color: aquamarine;
+  font-size: 16px;
+}
