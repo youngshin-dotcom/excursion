@@ -53,6 +53,12 @@ p {
   padding-bottom: 14px;
 }
 
+footer p {
+  margin: 0;
+  padding: 0 16px 20px;
+  text-align: right;
+}
+
 @media (max-width: 700px) {
   h1 {
     font-size: 38px;
